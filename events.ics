@@ -5,10 +5,24 @@ METHOD:PUBLISH
 X-WR-CALNAME:ImprovWorks Berlin – Shows
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
+SUMMARY:The Naked Flamingos!
+DTSTART:20261205T183000Z
+DTEND:20261205T210000Z
+DTSTAMP:20261206T052934Z
+UID:e99697db-2a59-41d3-b6a1-c4630248d41d@improvworksberlin.com
+DESCRIPTION:https://www.improvworksberlin.com/event-info/the-naked-flaming
+ os
+GEO:52.5035468;13.4544607
+LAST-MODIFIED:20261111T144106Z
+LOCATION:ImprovWorks Berlin\, Rudolfstraße 14\, 10245 Berlin\, Germany
+STATUS:CONFIRMED
+URL:https://www.improvworksberlin.com/event-info/the-naked-flamingos
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Short & Sweet Jam / Open Stage
 DTSTART:20261206T183000Z
 DTEND:20261206T210000Z
-DTSTAMP:20261205T234457Z
+DTSTAMP:20261206T052934Z
 UID:2d442040-fc17-4921-a871-6a31d2001a5d@improvworksberlin.com
 DESCRIPTION:https://www.improvworksberlin.com/event-info/short-sweet-jam-o
  pen-stage-2026-12-06-19-30
@@ -23,7 +37,7 @@ BEGIN:VEVENT
 SUMMARY:Challenge Accepted!
 DTSTART:20261212T183000Z
 DTEND:20261212T210000Z
-DTSTAMP:20261205T234457Z
+DTSTAMP:20261206T052934Z
 UID:7706014c-2a6f-455b-b07f-6aa78d228875@improvworksberlin.com
 DESCRIPTION:https://www.improvworksberlin.com/event-info/challenge-accepte
  d-7
@@ -37,7 +51,7 @@ BEGIN:VEVENT
 SUMMARY:Short & Sweet Jam / Open Stage
 DTSTART:20261213T183000Z
 DTEND:20261213T210000Z
-DTSTAMP:20261205T234457Z
+DTSTAMP:20261206T052934Z
 UID:75e1284e-05a2-4938-8eac-135e096794f9@improvworksberlin.com
 DESCRIPTION:https://www.improvworksberlin.com/event-info/short-sweet-jam-o
  pen-stage-2026-12-13-19-30
@@ -52,7 +66,7 @@ BEGIN:VEVENT
 SUMMARY:New Year's Eve
 DTSTART:20261231T183000Z
 DTEND:20270101T000000Z
-DTSTAMP:20261205T234457Z
+DTSTAMP:20261206T052934Z
 UID:10202607-30c0-4171-90de-fbf9b5f8a325@improvworksberlin.com
 DESCRIPTION:https://www.improvworksberlin.com/event-info/new-years-eve
 GEO:52.5035468;13.4544607
@@ -65,7 +79,7 @@ BEGIN:VEVENT
 SUMMARY:The Improv Hostel
 DTSTART:20270108T183000Z
 DTEND:20270108T210000Z
-DTSTAMP:20261205T234457Z
+DTSTAMP:20261206T052934Z
 UID:3a058efe-fef8-4b5c-84d9-7ca4ada84158@improvworksberlin.com
 DESCRIPTION:https://www.improvworksberlin.com/event-info/the-improv-hostel
  -16
