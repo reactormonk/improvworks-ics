@@ -5,10 +5,24 @@ METHOD:PUBLISH
 X-WR-CALNAME:ImprovWorks Berlin – Shows
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
+SUMMARY:Sounds Fun!
+DTSTART:20261208T163000Z
+DTEND:20261208T180000Z
+DTSTAMP:20261207T181522Z
+UID:0e98a268-2f0d-4af9-8814-83fdd0eb9127@improvworksberlin.com
+DESCRIPTION:An all-experience-level first step into music.\n\nhttps://www.
+ improvworksberlin.com/event-info/sounds-fun-2
+GEO:52.5035468;13.4544607
+LAST-MODIFIED:20261207T010242Z
+LOCATION:ImprovWorks Berlin\, Rudolfstraße 14\, 10245 Berlin\, Germany
+STATUS:CONFIRMED
+URL:https://www.improvworksberlin.com/event-info/sounds-fun-2
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Challenge Accepted!
 DTSTART:20261212T183000Z
 DTEND:20261212T210000Z
-DTSTAMP:20261207T055238Z
+DTSTAMP:20261207T181522Z
 UID:7706014c-2a6f-455b-b07f-6aa78d228875@improvworksberlin.com
 DESCRIPTION:https://www.improvworksberlin.com/event-info/challenge-accepte
  d-7
@@ -22,7 +36,7 @@ BEGIN:VEVENT
 SUMMARY:Short & Sweet Jam / Open Stage
 DTSTART:20261213T183000Z
 DTEND:20261213T210000Z
-DTSTAMP:20261207T055238Z
+DTSTAMP:20261207T181522Z
 UID:75e1284e-05a2-4938-8eac-135e096794f9@improvworksberlin.com
 DESCRIPTION:https://www.improvworksberlin.com/event-info/short-sweet-jam-o
  pen-stage-2026-12-13-19-30
@@ -37,7 +51,7 @@ BEGIN:VEVENT
 SUMMARY:New Year's Eve
 DTSTART:20261231T183000Z
 DTEND:20270101T000000Z
-DTSTAMP:20261207T055238Z
+DTSTAMP:20261207T181522Z
 UID:10202607-30c0-4171-90de-fbf9b5f8a325@improvworksberlin.com
 DESCRIPTION:https://www.improvworksberlin.com/event-info/new-years-eve
 GEO:52.5035468;13.4544607
@@ -50,7 +64,7 @@ BEGIN:VEVENT
 SUMMARY:The Improv Hostel
 DTSTART:20270108T183000Z
 DTEND:20270108T210000Z
-DTSTAMP:20261207T055238Z
+DTSTAMP:20261207T181522Z
 UID:3a058efe-fef8-4b5c-84d9-7ca4ada84158@improvworksberlin.com
 DESCRIPTION:https://www.improvworksberlin.com/event-info/the-improv-hostel
  -16
@@ -59,5 +73,19 @@ LAST-MODIFIED:20261116T134744Z
 LOCATION:ImprovWorks Berlin\, Rudolfstraße 14\, 10245 Berlin\, Germany
 STATUS:CONFIRMED
 URL:https://www.improvworksberlin.com/event-info/the-improv-hostel-16
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Naked Flamingos!
+DTSTART:20270109T183000Z
+DTEND:20270109T210000Z
+DTSTAMP:20261207T181522Z
+UID:a730922e-8d08-4401-8995-3718e2564faf@improvworksberlin.com
+DESCRIPTION:https://www.improvworksberlin.com/event-info/the-naked-flaming
+ os-2
+GEO:52.5035468;13.4544607
+LAST-MODIFIED:20261207T155259Z
+LOCATION:ImprovWorks Berlin\, Rudolfstraße 14\, 10245 Berlin\, Germany
+STATUS:CONFIRMED
+URL:https://www.improvworksberlin.com/event-info/the-naked-flamingos-2
 END:VEVENT
 END:VCALENDAR
