@@ -5,24 +5,10 @@ METHOD:PUBLISH
 X-WR-CALNAME:ImprovWorks Berlin – Shows
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-SUMMARY:Sounds Fun!
-DTSTART:20261208T163000Z
-DTEND:20261208T180000Z
-DTSTAMP:20261208T093327Z
-UID:0e98a268-2f0d-4af9-8814-83fdd0eb9127@improvworksberlin.com
-DESCRIPTION:An all-experience-level first step into music.\n\nhttps://www.
- improvworksberlin.com/event-info/sounds-fun-2
-GEO:52.5035468;13.4544607
-LAST-MODIFIED:20261207T010242Z
-LOCATION:ImprovWorks Berlin\, Rudolfstraße 14\, 10245 Berlin\, Germany
-STATUS:CONFIRMED
-URL:https://www.improvworksberlin.com/event-info/sounds-fun-2
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Challenge Accepted!
 DTSTART:20261212T183000Z
 DTEND:20261212T210000Z
-DTSTAMP:20261208T093327Z
+DTSTAMP:20261208T225819Z
 UID:7706014c-2a6f-455b-b07f-6aa78d228875@improvworksberlin.com
 DESCRIPTION:https://www.improvworksberlin.com/event-info/challenge-accepte
  d-7
@@ -36,7 +22,7 @@ BEGIN:VEVENT
 SUMMARY:Short & Sweet Jam / Open Stage
 DTSTART:20261213T183000Z
 DTEND:20261213T210000Z
-DTSTAMP:20261208T093327Z
+DTSTAMP:20261208T225819Z
 UID:75e1284e-05a2-4938-8eac-135e096794f9@improvworksberlin.com
 DESCRIPTION:https://www.improvworksberlin.com/event-info/short-sweet-jam-o
  pen-stage-2026-12-13-19-30
@@ -51,7 +37,7 @@ BEGIN:VEVENT
 SUMMARY:New Year's Eve
 DTSTART:20261231T183000Z
 DTEND:20270101T000000Z
-DTSTAMP:20261208T093327Z
+DTSTAMP:20261208T225819Z
 UID:10202607-30c0-4171-90de-fbf9b5f8a325@improvworksberlin.com
 DESCRIPTION:https://www.improvworksberlin.com/event-info/new-years-eve
 GEO:52.5035468;13.4544607
@@ -61,10 +47,57 @@ STATUS:CONFIRMED
 URL:https://www.improvworksberlin.com/event-info/new-years-eve
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Short & Sweet Jam / Open Stage
+DTSTART:20270103T183000Z
+DTEND:20270103T210000Z
+DTSTAMP:20261208T225819Z
+UID:dc2027ca-0f7b-4d75-b673-ffe6d0e026c7@improvworksberlin.com
+DESCRIPTION:https://www.improvworksberlin.com/event-info/short-sweet-jam-o
+ pen-stage-2027-01-03-19-30
+GEO:52.5035468;13.4544607
+LAST-MODIFIED:20261208T161309Z
+LOCATION:ImprovWorks Berlin\, Rudolfstraße 14\, 10245 Berlin\, Germany
+STATUS:CONFIRMED
+URL:https://www.improvworksberlin.com/event-info/short-sweet-jam-open-stag
+ e-2027-01-03-19-30
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sounds Fun!
+DTSTART:20270105T163000Z
+DTEND:20270105T180000Z
+DTSTAMP:20261208T225819Z
+UID:60e50eec-063c-4757-ac9a-f7324195614d@improvworksberlin.com
+DESCRIPTION:An all-experience-level first step into music.\n\nhttps://www.
+ improvworksberlin.com/event-info/sounds-fun-2027-01-05-17-30
+GEO:52.5035468;13.4544607
+LAST-MODIFIED:20261208T160710Z
+LOCATION:ImprovWorks Berlin\, Rudolfstraße 14\, 10245 Berlin\, Germany
+STATUS:CONFIRMED
+URL:https://www.improvworksberlin.com/event-info/sounds-fun-2027-01-05-17-
+ 30
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Meetup/Drop-in Workshop
+DTSTART:20270106T163000Z
+DTEND:20270106T180000Z
+DTSTAMP:20261208T225819Z
+UID:066c5d9f-5c74-490e-ae06-0a992234e533@improvworksberlin.com
+DESCRIPTION:Whether you're an experienced improviser or a total beginner\,
+  this weekly workshop will get you connecting\, learning and laughing in n
+ o time!\n\nhttps://www.improvworksberlin.com/event-info/meetup-drop-in-wor
+ kshop-2027-01-06-17-30
+GEO:52.5035468;13.4544607
+LAST-MODIFIED:20261208T160943Z
+LOCATION:ImprovWorks Berlin\, Rudolfstraße 14\, 10245 Berlin\, Germany
+STATUS:CONFIRMED
+URL:https://www.improvworksberlin.com/event-info/meetup-drop-in-workshop-2
+ 027-01-06-17-30
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Improv Hostel
 DTSTART:20270108T183000Z
 DTEND:20270108T210000Z
-DTSTAMP:20261208T093327Z
+DTSTAMP:20261208T225819Z
 UID:3a058efe-fef8-4b5c-84d9-7ca4ada84158@improvworksberlin.com
 DESCRIPTION:https://www.improvworksberlin.com/event-info/the-improv-hostel
  -16
@@ -78,14 +111,61 @@ BEGIN:VEVENT
 SUMMARY:The Naked Flamingos!
 DTSTART:20270109T183000Z
 DTEND:20270109T210000Z
-DTSTAMP:20261208T093327Z
+DTSTAMP:20261208T225819Z
 UID:a730922e-8d08-4401-8995-3718e2564faf@improvworksberlin.com
 DESCRIPTION:https://www.improvworksberlin.com/event-info/the-naked-flaming
  os-2
 GEO:52.5035468;13.4544607
-LAST-MODIFIED:20261207T155259Z
+LAST-MODIFIED:20261208T153546Z
 LOCATION:ImprovWorks Berlin\, Rudolfstraße 14\, 10245 Berlin\, Germany
 STATUS:CONFIRMED
 URL:https://www.improvworksberlin.com/event-info/the-naked-flamingos-2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Short & Sweet Jam / Open Stage
+DTSTART:20270110T183000Z
+DTEND:20270110T210000Z
+DTSTAMP:20261208T225819Z
+UID:d4159e02-82f0-4a93-a736-2ea87ba3b5f5@improvworksberlin.com
+DESCRIPTION:https://www.improvworksberlin.com/event-info/short-sweet-jam-o
+ pen-stage-2027-01-10-19-30
+GEO:52.5035468;13.4544607
+LAST-MODIFIED:20261208T161311Z
+LOCATION:ImprovWorks Berlin\, Rudolfstraße 14\, 10245 Berlin\, Germany
+STATUS:CONFIRMED
+URL:https://www.improvworksberlin.com/event-info/short-sweet-jam-open-stag
+ e-2027-01-10-19-30
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sounds Fun!
+DTSTART:20270112T163000Z
+DTEND:20270112T180000Z
+DTSTAMP:20261208T225819Z
+UID:e3510661-90e6-44f3-9184-d48ec60dfcef@improvworksberlin.com
+DESCRIPTION:An all-experience-level first step into music.\n\nhttps://www.
+ improvworksberlin.com/event-info/sounds-fun-2027-01-12-17-30
+GEO:52.5035468;13.4544607
+LAST-MODIFIED:20261208T160716Z
+LOCATION:ImprovWorks Berlin\, Rudolfstraße 14\, 10245 Berlin\, Germany
+STATUS:CONFIRMED
+URL:https://www.improvworksberlin.com/event-info/sounds-fun-2027-01-12-17-
+ 30
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Meetup/Drop-in Workshop
+DTSTART:20270113T163000Z
+DTEND:20270113T180000Z
+DTSTAMP:20261208T225819Z
+UID:36464b9e-8a63-4b0e-86d9-ab5c67d58418@improvworksberlin.com
+DESCRIPTION:Whether you're an experienced improviser or a total beginner\,
+  this weekly workshop will get you connecting\, learning and laughing in n
+ o time!\n\nhttps://www.improvworksberlin.com/event-info/meetup-drop-in-wor
+ kshop-2027-01-13-17-30
+GEO:52.5035468;13.4544607
+LAST-MODIFIED:20261208T160947Z
+LOCATION:ImprovWorks Berlin\, Rudolfstraße 14\, 10245 Berlin\, Germany
+STATUS:CONFIRMED
+URL:https://www.improvworksberlin.com/event-info/meetup-drop-in-workshop-2
+ 027-01-13-17-30
 END:VEVENT
 END:VCALENDAR
