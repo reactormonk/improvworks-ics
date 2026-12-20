@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:New Year's Eve
 DTSTART:20261231T183000Z
 DTEND:20270101T000000Z
-DTSTAMP:20261220T032310Z
+DTSTAMP:20261220T113103Z
 UID:10202607-30c0-4171-90de-fbf9b5f8a325@improvworksberlin.com
 DESCRIPTION:https://www.improvworksberlin.com/event-info/new-years-eve
 GEO:52.5035468;13.4544607
@@ -21,7 +21,7 @@ BEGIN:VEVENT
 SUMMARY:Short & Sweet Jam / Open Stage
 DTSTART:20270103T183000Z
 DTEND:20270103T210000Z
-DTSTAMP:20261220T032310Z
+DTSTAMP:20261220T113103Z
 UID:dc2027ca-0f7b-4d75-b673-ffe6d0e026c7@improvworksberlin.com
 DESCRIPTION:https://www.improvworksberlin.com/event-info/short-sweet-jam-o
  pen-stage-2027-01-03-19-30
@@ -36,7 +36,7 @@ BEGIN:VEVENT
 SUMMARY:Sounds Fun!
 DTSTART:20270105T163000Z
 DTEND:20270105T180000Z
-DTSTAMP:20261220T032310Z
+DTSTAMP:20261220T113103Z
 UID:60e50eec-063c-4757-ac9a-f7324195614d@improvworksberlin.com
 DESCRIPTION:An all-experience-level first step into music.\n\nhttps://www.
  improvworksberlin.com/event-info/sounds-fun-2027-01-05-17-30
@@ -51,7 +51,7 @@ BEGIN:VEVENT
 SUMMARY:Meetup/Drop-in Workshop
 DTSTART:20270106T163000Z
 DTEND:20270106T180000Z
-DTSTAMP:20261220T032310Z
+DTSTAMP:20261220T113103Z
 UID:066c5d9f-5c74-490e-ae06-0a992234e533@improvworksberlin.com
 DESCRIPTION:Whether you're an experienced improviser or a total beginner\,
   this weekly workshop will get you connecting\, learning and laughing in n
@@ -68,7 +68,7 @@ BEGIN:VEVENT
 SUMMARY:The Improv Hostel
 DTSTART:20270108T183000Z
 DTEND:20270108T210000Z
-DTSTAMP:20261220T032310Z
+DTSTAMP:20261220T113103Z
 UID:3a058efe-fef8-4b5c-84d9-7ca4ada84158@improvworksberlin.com
 DESCRIPTION:https://www.improvworksberlin.com/event-info/the-improv-hostel
  -16
@@ -82,7 +82,7 @@ BEGIN:VEVENT
 SUMMARY:The Naked Flamingos!
 DTSTART:20270109T183000Z
 DTEND:20270109T210000Z
-DTSTAMP:20261220T032310Z
+DTSTAMP:20261220T113103Z
 UID:a730922e-8d08-4401-8995-3718e2564faf@improvworksberlin.com
 DESCRIPTION:https://www.improvworksberlin.com/event-info/the-naked-flaming
  os-2
@@ -96,7 +96,7 @@ BEGIN:VEVENT
 SUMMARY:Short & Sweet Jam / Open Stage
 DTSTART:20270110T183000Z
 DTEND:20270110T210000Z
-DTSTAMP:20261220T032310Z
+DTSTAMP:20261220T113103Z
 UID:d4159e02-82f0-4a93-a736-2ea87ba3b5f5@improvworksberlin.com
 DESCRIPTION:https://www.improvworksberlin.com/event-info/short-sweet-jam-o
  pen-stage-2027-01-10-19-30
@@ -111,7 +111,7 @@ BEGIN:VEVENT
 SUMMARY:Sounds Fun!
 DTSTART:20270112T163000Z
 DTEND:20270112T180000Z
-DTSTAMP:20261220T032310Z
+DTSTAMP:20261220T113103Z
 UID:e3510661-90e6-44f3-9184-d48ec60dfcef@improvworksberlin.com
 DESCRIPTION:An all-experience-level first step into music.\n\nhttps://www.
  improvworksberlin.com/event-info/sounds-fun-2027-01-12-17-30
@@ -126,7 +126,7 @@ BEGIN:VEVENT
 SUMMARY:Meetup/Drop-in Workshop
 DTSTART:20270113T163000Z
 DTEND:20270113T180000Z
-DTSTAMP:20261220T032310Z
+DTSTAMP:20261220T113103Z
 UID:36464b9e-8a63-4b0e-86d9-ab5c67d58418@improvworksberlin.com
 DESCRIPTION:Whether you're an experienced improviser or a total beginner\,
   this weekly workshop will get you connecting\, learning and laughing in n
